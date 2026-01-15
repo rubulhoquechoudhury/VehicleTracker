@@ -1,5 +1,5 @@
 {
-  "name": "bustrack",
+  "name": "VehicleTrack",
   "version": "1.0.0",
   "description": "Vehicle tracking system",
   "main": "server/index.js",
